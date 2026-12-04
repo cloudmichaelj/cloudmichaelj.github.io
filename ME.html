@@ -132,6 +132,27 @@ blockquote cite {
     padding-left: 1.5em;
 }
 
+.odd-proof {
+  display: grid;
+  grid-template-columns: repeat(5, 22px);
+  gap: 8px;
+  justify-content: center;
+  margin: 30px auto;
+}
+
+.odd-proof span {
+  display: block;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+}
+
+.odd-proof .layer1 { background: #DDAA78; }
+.odd-proof .layer2 { background: #C6D7B2; }
+.odd-proof .layer3 { background: #A8C98A; }
+.odd-proof .layer4 { background: #91B5A0; }
+.odd-proof .layer5 { background: #E3E8C5; }
+
 </style>
 </head>
 <body>
@@ -2200,6 +2221,53 @@ This raises an intriguing question: Does the diagram itself constitute a proof, 
 There are different views on this question.
 One holds that words are not indispensable to mathematical reasoning, even though they play important roles in communicating, clarifying, and validating arguments.
 Nonetheless, it is difficult to imagine an entire mathematical subject being developed and presented without words.
+</p>
+
+<p>
+Let's take the simplest example I know of.
+</p>
+
+<div class="odd-proof">
+
+  <!-- Row 1 -->
+  <span class="layer1"></span>
+  <span class="layer2"></span>
+  <span class="layer3"></span>
+  <span class="layer4"></span>
+  <span class="layer5"></span>
+
+  <!-- Row 2 -->
+  <span class="layer2"></span>
+  <span class="layer2"></span>
+  <span class="layer3"></span>
+  <span class="layer4"></span>
+  <span class="layer5"></span>
+
+  <!-- Row 3 -->
+  <span class="layer3"></span>
+  <span class="layer3"></span>
+  <span class="layer3"></span>
+  <span class="layer4"></span>
+  <span class="layer5"></span>
+
+  <!-- Row 4 -->
+  <span class="layer4"></span>
+  <span class="layer4"></span>
+  <span class="layer4"></span>
+  <span class="layer4"></span>
+  <span class="layer5"></span>
+
+  <!-- Row 5 -->
+  <span class="layer5"></span>
+  <span class="layer5"></span>
+  <span class="layer5"></span>
+  <span class="layer5"></span>
+  <span class="layer5"></span>
+
+</div>
+
+<p>
+If shown this diagram without any text, how many people would arrive at the formula 1 + 3 + 5 + &middot;&nbsp;&middot;&nbsp;&middot; + (2<em>n</em> − 1) = <em>n</em><sup>2</sup> &nbsp;?
 </p>
 
 <h2>Mathematical English as an Integrated System</h2>
